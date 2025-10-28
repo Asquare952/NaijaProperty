@@ -1,0 +1,360 @@
+.hero {
+  background-color: #1c212b1a;
+  background: url("/assets/home-hero-bg-img.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 924px;
+  border-bottom-right-radius: 150px;
+}
+.heroContents {
+  margin-top: 10rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+.heroTitle {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.heroTitle > h1 {
+  font-weight: 700;
+  font-size: 88px;
+  color: white;
+}
+.heroTitle > div {
+  background-color: white;
+  color: #c9bdab;
+  padding: 10px;
+  border-top-right-radius: 5px;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px;
+}
+.heroTitle > div > p {
+  font-weight: 500;
+  font-size: 24.89px;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background-color: #ffffff;
+  border: 5px solid #c9bdab;
+  padding: 10px;
+  border-radius: 10px;
+}
+select {
+  padding: 24px 90px 24px 10px;
+  outline: none;
+  border: none;
+}
+form > button {
+  color: #ffffff;
+  background-color: #5b656f;
+  padding: 15px 16px 15px 16px;
+  border: none;
+  border-top-right-radius: 10px;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+.date,
+.guest,
+.price {
+  border-left: 1px solid #dfe3e7;
+}
+
+/* top villas section */
+.topVillasContents {
+  margin: 5rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+.topVillasTitle {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+}
+.topVillasTitle > h2 {
+  font-weight: 700;
+  font-size: 60px;
+}
+.topVillasTitle > p {
+  width: 720px;
+  font-weight: 500;
+  font-size: 16px;
+  color: #181d24;
+  text-align: center;
+}
+.propertiesCard {
+  display: flex;
+  flex-direction: column;
+  border-bottom-right-radius: 30px;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+}
+.imageContainer {
+  position: relative;
+}
+.priceTag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: #f5e9d6;
+  padding: 10px;
+  border-bottom: 4px solid #918675;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 20px;
+  border-bottom-left-radius: 4px;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+}
+.propertyContents {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 20px;
+}
+.propertyLocation {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 100px;
+  background-color: black;
+}
+.propertyCapacity {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+.capacity {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Our region */
+.ourRegionContainer {
+  width: 100%;
+  height: 990px;
+  background-color: #c9bdab;
+  padding-top: 5rem;
+  border-bottom-right-radius: 150px;
+}
+.ourRegionContents {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.ourRegionTitle {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+}
+.ourRegionTitle > h2 {
+  font-weight: 700;
+  font-size: 60px;
+}
+.ourRegionTitle > p {
+  width: 600px;
+  font-weight: 500;
+  font-size: 16px;
+  color: #181d24;
+  text-align: center;
+}
+.regions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.mountains {
+  width: 675px;
+  height: 450px;
+  display: flex;
+  align-items: flex-end;
+  padding: 25px;
+  background: url("../../assets/region-img-1.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-top-left-radius: 3px;
+  border-bottom-left-radius: 80px;
+  border-bottom-right-radius: 3px;
+  border-top-right-radius: 80px;
+}
+.coastline {
+  width: 675px;
+  height: 450px;
+  display: flex;
+  align-items: flex-end;
+  padding: 25px;
+  background: url("../../assets/region-img-2.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-top-left-radius: 80px;
+  border-bottom-left-radius: 3px;
+  border-bottom-right-radius: 80px;
+  border-top-right-radius: 3px;
+}
+.mountainsContents {
+  font-weight: 400;
+  font-size: 66px;
+  color: #ffff;
+}
+.mountainsContents > p {
+  font-weight: 400;
+  font-size: 20px;
+  color: #ffff;
+}
+.coastalinesContents {
+  font-weight: 400;
+  font-size: 66px;
+  color: #ffff;
+}
+.coastalinesContents > p {
+  font-weight: 400;
+  font-size: 20px;
+  color: #ffff;
+}
+
+/* propeties specialties */
+.subPropSpecalties {
+  margin: 7rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+}
+.propSpecaltiesTitle {
+  font-weight: 700;
+  font-size: 60px;
+  text-align: center;
+}
+.specialties {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem;
+}
+.specialty {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.specialtiesImg {
+  width: 32px;
+}
+.specialtyDesc > h3 {
+  font-weight: 700;
+  font-size: 28px;
+  color: #181d24;
+}
+.specialtyDesc > div {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #5b656f;
+}
+.specialtyDesc > p {
+  font-weight: 500;
+  font-size: 16px;
+}
+
+/* CTA */
+.ctaContainer {
+  width: 100%;
+  height: 729px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("/assets/cta-section-bg-img.png");
+  background-color: #00000033;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.ctaCard {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  background-color: rgba(245, 224, 224, 0.864);
+  padding: 20px;
+  border-top-left-radius: 60px;
+  border-top-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  border-bottom-right-radius: 60px;
+}
+.ctaCardTitle {
+  text-align: center;
+}
+.ctaCardTitle > p {
+  font-weight: 700;
+  font-size: 16px;
+  color: #5b656f;
+}
+.ctaCardTitle > h3 {
+  font-weight: 700;
+  font-size: 52px;
+  color: #181d24;
+}
+.ctaCard > p {
+  width: 436px;
+  text-align: center;
+}
+.ctaBtn {
+  color: #ffffff;
+  background-color: #5b656f;
+  padding: 15px 16px 15px 16px;
+  border: none;
+}
+
+/* about */
+.aboutSectionContents {
+  margin-top: 10rem;
+  display: flex;
+  justify-content: space-between;
+}
+.aboutLeft{
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.aboutLeftTop{
+  display: flex;
+  flex-direction: column;
+  gap: 70px;
+}
+.aboutLeftTop > h2{
+  font-weight: 700;
+  font-size: 60px;
+  color: #181D24;
+}
+.aboutLeftbottom{
+  width: 659px;
+  font-weight: 400;
+  font-size: 26px;
+  color: #181D24;
+  background-color: #DFE3E7;
+  padding: 26px 16.3px 26px 16.3px;
+  border-radius: 3.06px;
+}
+.aboutPara{
+  width: 513px;
+  font-weight: 500;
+  font-size: 18px;
+  color: #181D24;
+}
+

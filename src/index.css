@@ -1,0 +1,70 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+/* :root{
+
+} */
+ body{
+  color: #000000;
+  background-color: #ffff;
+ }
+a {
+  text-decoration: none;
+  color: inherit;
+}
+li {
+  list-style: none;
+}
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+header {
+  color: white;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+}
+.header-contents {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nav-links ul {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+/* footer */
+.footer-bg{
+  background: url("../public/assets/contact-section-bg-img.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 835px;
+}
+footer{
+  background-color: #DFE3E7;
+  height: 100px;
+  padding: 30px 0;
+}
+
+
+
+
+@media only screen and (max-width: 600px) {
+  .nav-links{
+    display: none;
+  }
+}
