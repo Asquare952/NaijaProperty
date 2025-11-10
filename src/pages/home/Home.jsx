@@ -28,19 +28,19 @@ const Home = () => {
           slidesToShow: 3,
           slidesToScroll: 3,
           infinite: true,
-          dots: true,
+          dots: false,
+        },
+      },
+      {
+        breakpoint: 768,
+        settings: {
+          slidesToShow: 2,
+          slidesToScroll: 2,
+          // initialSlide: 2,
         },
       },
       {
         breakpoint: 600,
-        settings: {
-          slidesToShow: 2,
-          slidesToScroll: 2,
-          initialSlide: 2,
-        },
-      },
-      {
-        breakpoint: 480,
         settings: {
           slidesToShow: 1,
           slidesToScroll: 1,
@@ -61,8 +61,8 @@ const Home = () => {
             </div>
           </div>
 
-          <div>
-            <form>
+          <div className={Styles.searchContainer}>
+            <form className={Styles.heroSearch}>
               {/* location */}
               <div>
                 <select>

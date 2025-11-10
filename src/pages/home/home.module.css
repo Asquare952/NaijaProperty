@@ -39,7 +39,7 @@
   text-align: center;
 }
 
-form {
+.heroSearch {
   display: flex;
   align-items: center;
   gap: 1rem;
@@ -327,34 +327,151 @@ form > button {
   display: flex;
   justify-content: space-between;
 }
-.aboutLeft{
+.aboutLeft {
   display: flex;
   flex-direction: column;
   gap: 80px;
 }
-.aboutLeftTop{
+.aboutLeftTop {
   display: flex;
   flex-direction: column;
   gap: 70px;
 }
-.aboutLeftTop > h2{
+.aboutLeftTop > h2 {
   font-weight: 700;
   font-size: 60px;
-  color: #181D24;
+  color: #181d24;
 }
-.aboutLeftbottom{
+.aboutLeftbottom {
   width: 659px;
   font-weight: 400;
   font-size: 26px;
-  color: #181D24;
-  background-color: #DFE3E7;
+  color: #181d24;
+  background-color: #dfe3e7;
   padding: 26px 16.3px 26px 16.3px;
   border-radius: 3.06px;
 }
-.aboutPara{
+.aboutPara {
   width: 513px;
   font-weight: 500;
   font-size: 18px;
-  color: #181D24;
+  color: #181d24;
 }
-
+@media only screen and (max-width: 1024px) {
+  .aboutSectionContents {
+    flex-direction: column-reverse;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .hero {
+    height: 619px;
+    border-bottom-right-radius: 80px;
+  }
+  .heroTitle {
+    margin-top: 5rem;
+  }
+  .heroTitle > h1 {
+    font-size: 44px;
+  }
+  .heroTitle > div > p {
+    font-size: 14px;
+    text-align: center;
+  }
+  .searchContainer {
+    display: none;
+  }
+  .topVillasTitle > h2 {
+    font-size: 44px;
+  }
+  .topVillasTitle > p {
+    width: 335px;
+    font-size: 16px;
+    text-align: left;
+  }
+  .ourRegionContainer {
+    border-bottom-right-radius: 60px;
+  }
+  .regions {
+    flex-direction: column;
+  }
+  .ourRegionTitle > h2 {
+    font-weight: 700;
+    font-size: 44px;
+  }
+  .ourRegionTitle > p {
+    width: 335px;
+    font-weight: 400;
+    text-align: center;
+  }
+  .mountains {
+    width: 335px;
+    height: 302px;
+  }
+  .coastline {
+    width: 335px;
+    height: 302px;
+  }
+  .mountainsContents {
+    font-weight: 400;
+    font-size: 44px;
+    color: #ffff;
+  }
+  .mountainsContents > p {
+    font-weight: 400;
+    font-size: 16px;
+    color: #ffff;
+  }
+  .coastalinesContents {
+    font-weight: 400;
+    font-size: 44px;
+    color: #ffff;
+  }
+  .coastalinesContents > p {
+    font-weight: 400;
+    font-size: 16px;
+    color: #ffff;
+  }
+  .propSpecaltiesTitle {
+    width: 375px;
+    font-size: 36px;
+  }
+  .specialties {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 5rem;
+  }
+  .ctaCardTitle > h3 {
+    font-size: 36px;
+  }
+  .ctaCard > p {
+    width: 295px;
+  }
+  .aboutSectionContents {
+    flex-direction: column-reverse;
+  }
+  .aboutPara {
+    width: 335px;
+  }
+  .specialty{
+    flex-direction: row;
+  }
+}
+@media only screen and (max-width: 600px) {
+  .specialties {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .subPropSpecalties{
+    justify-content: center;
+    align-items: center;
+  }
+  .aboutSectionContents {
+    flex-direction: column-reverse;
+  }
+  .aboutPara {
+    width: 335px;
+  }
+  .aboutLeftbottom {
+    width: 311px;
+    font-size: 18px;
+    text-align: center;
+  }
+}
